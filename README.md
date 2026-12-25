@@ -26,6 +26,8 @@
 
 A **rootless-computing** peer-to-peer browser app. No backend of its own beyond the self-hosted WebRTC stack listed below. State lives in a Yjs mesh shared by everyone in the same room.
 
+Type your name and tap **Claim host role**: every phone in the room shows your name in large letters. Tap **Release for handoff** and the next person can claim it. If the host leaves without that, or the host's phone is locked for half a minute, the role is open again.
+
 Read the principles → **https://baditaflorin.github.io/rootless-computing/principles.html**
 
 ## Quickstart
